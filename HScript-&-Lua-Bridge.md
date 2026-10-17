@@ -1,6 +1,6 @@
 # Interoperability: runLuaCode Bridge
 
-A specialized bridge built directly into the engine core, enabling HScript frameworks to safely execute native Lua structures on the fly.
+A specialized bridge built directly into the engine core, enabling HScript frameworks to safely execute native Lua structures.
 
 ## runLuaCode
 
